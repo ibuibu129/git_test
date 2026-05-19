@@ -6,6 +6,7 @@ public class sample01 {
 		System.out.println("渡辺伊歩希");
 		System.out.println(22);
 		System.out.println("solxyzグループ");
+		System.out.println("田町");
 	}
 
 }
