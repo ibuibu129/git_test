@@ -3,7 +3,8 @@ package p01;
 public class sample01 {
 
 	public static void main(String[] args) {
-		System.out.println("山田太郎");
+		System.out.println("渡辺伊歩希");
+		System.out.println(22);
 	}
 
 }
