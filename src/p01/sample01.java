@@ -7,6 +7,7 @@ public class sample01 {
 		System.out.println(22);
 		System.out.println("solxyzグループ");
 		System.out.println("田町222");
+		System.out.println("三田333");
 	}
 
 }
